@@ -3,4 +3,8 @@ X after 1NT overcall<br/>
 
 
 Mix raise <br/>
-1c (1s) (p) 3H, spade and 8-10 P<br/>
+(1C)-1S-(P)-2S: 3 card support, 6-10 pts<br/>
+(1C)-1S-(P)-3H: 4 card support, 8-10 pts： mix raise<br/>
+(1C)-1S-(P)-2C: 3-4 card support, 11+pts<br/>
+(1C)-1S-(P)-3S: 4 card support, preempt<br/>
+1S-(X/2C)-3H: 4 card support. 8-10 pts<br/>
