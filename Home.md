@@ -30,7 +30,7 @@
 [Response Over Opp's takeout double](https://github.com/folksbridge21/system2/wiki/Response-Over-Opp%27s-takeout-double)<br/>
 [Overcall over partner’s 1NT](https://github.com/folksbridge21/system2/wiki/Overcall-over-partner%E2%80%99s-1NT)<br/>
 [Defense against Precision 1C](https://github.com/michaelw123/system/wiki/Defense-against-Precision-1C)<br/>
-[Defense against 1C opening transfer response]()<br/>
+[Defense against 1C opening transfer response](https://github.com/michaelw123/system/wiki/Defense-against-1C-opening-transfer-response)<br/>
 [Defense Against Multi 2D Opening](https://github.com/folksbridge21/system2/wiki/Z_Defense-Against-Multi-2D-Opening)<br/>
 
 
