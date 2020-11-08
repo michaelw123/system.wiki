@@ -1,6 +1,6 @@
-X = Majors; NT = minors
-(1C)-Dbl: H+S, at least 4-4
-(1C)-1D: single suited
-(1C)-1H: H+minor
-(1C)-1S: S+minor
-(1C)-1NT: C+D
+X = Majors; NT = minors<br/>
+(1C)-Dbl: H+S, at least 4-4<br/>
+(1C)-1D: single suited<br/>
+(1C)-1H: H+minor<br/>
+(1C)-1S: S+minor<br/>
+(1C)-1NT: C+D<br/>
