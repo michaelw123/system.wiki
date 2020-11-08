@@ -27,4 +27,5 @@
 [输顿定律](https://www.bridgewebs.com/porthcawl/LOSING%20TRICK%20COUNT.htm) <br/>
 [The NebulousTwo Club](https://www.bridgewebs.com/ocala/The%20Nebulous%20Two%20Club.pdf)<br/>
 [Serious 3NT](http://www.acblunit390.org/Simon/bob-ser3n.htm)<br/>
+[Response Over Opp's takeout double](https://github.com/folksbridge21/system2/wiki/Response-Over-Opp%27s-takeout-double)<br/>
 
