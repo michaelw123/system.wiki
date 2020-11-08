@@ -1,6 +1,6 @@
 ## 约定叫 <br>
 
-[[Ingberman]]<br/>
+[Ingberman](https://github.com/folksbridge21/system2/wiki/Ingberman)
 [[XYZ]]<br/>
 [[Reverse Flannery]]<br/>
 [[Inverted Minors]]<br/>
