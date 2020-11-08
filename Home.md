@@ -4,7 +4,7 @@
 [XYZ](https://github.com/folksbridge21/system2/wiki/XYZ)<br/>
 [Reverse Flannery](https://github.com/folksbridge21/system2/wiki/Reverse-Flannery)<br/>
 [Inverted Minors](https://github.com/folksbridge21/system2/wiki/Inverted-Minors)<br/>
-[Jacoby 2NT](https://github.com/folksbridge21/system2/wiki/Jacoby-2NT<br/>
+[Jacoby 2NT](https://github.com/folksbridge21/system2/wiki/Jacoby-2NT)<br/>
 [Mini Splinter](https://github.com/folksbridge21/system2/wiki/Mini-Splinter)<br/>
 [Wolff Signoff](https://github.com/folksbridge21/system2/wiki/Wolff-Signoff)<br/>
 [Lebensohl after 1NT](https://github.com/folksbridge21/system2/wiki/Lebensohl-after-1NT)<br/>
@@ -18,7 +18,7 @@
 [Leaping-Michaels](https://github.com/folksbridge21/system2/wiki/Leaping-Michaels)<br/>
 [Lebensohl after Weak two](https://github.com/folksbridge21/system2/wiki/Lebensohl-after-weak-two)<br/>
 [Maximal Overcall Double](https://github.com/folksbridge21/system2/wiki/Max-Double)<br/>
-[[Snapdragon Double]]<br/>
+[Snapdragon Double](https://github.com/folksbridge21/system2/wiki/Snapdragon-Double)<br/>
 [Lead-Directing Double](http://kwbridge.com/leaddbl.htm)<br/>
 [Lead-Directing Penalty Double](http://kwbridge.com/leaddbl2.htm)<br/>
 [Serious 3NT](http://www.acblunit390.org/Simon/bob-ser3n.htm)  
