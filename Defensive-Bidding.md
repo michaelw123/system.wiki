@@ -1,4 +1,4 @@
-X after 1NT overcall<br/>
+X after 1NT overcall: DONT<br/>
 1c(1NT) X ? XX: single suit; 2c: c+higher 2D: D+M, 2H: H+S, 2S: S <br/>
 
 
