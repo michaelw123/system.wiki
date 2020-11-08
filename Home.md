@@ -1,7 +1,7 @@
 ## 约定叫 <br>
 
 [Ingberman](https://github.com/folksbridge21/system2/wiki/Ingberman)
-[[XYZ]]<br/>
+[[XYZ](https://github.com/folksbridge21/system2/wiki/XYZ)]<br/>
 [[Reverse Flannery]]<br/>
 [[Inverted Minors]]<br/>
 [[Jacoby 2NT]]<br/>
