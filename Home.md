@@ -29,7 +29,7 @@
 [Serious 3NT](http://www.acblunit390.org/Simon/bob-ser3n.htm)<br/>
 [One minor open Response Over Opp's takeout double](https://github.com/folksbridge21/system2/wiki/Response-Over-Opp%27s-takeout-double)<br/>
 [2NT-after-1m-1M-2M](https://github.com/michaelw123/system/wiki/2NT-after-1m-1M-2M)<br/>
-[One Major Open]()<br/>
+[One Major Open](https://github.com/michaelw123/system/wiki/one-major-open)<br/>
 [Overcall over partner’s 1NT](https://github.com/folksbridge21/system2/wiki/Overcall-over-partner%E2%80%99s-1NT)<br/>
 [Defense against Precision 1C](https://github.com/michaelw123/system/wiki/Defense-against-Precision-1C)<br/>
 [Defense against 1C opening transfer response](https://github.com/michaelw123/system/wiki/Defense-against-1C-opening-transfer-response)<br/>
