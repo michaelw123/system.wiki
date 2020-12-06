@@ -27,7 +27,7 @@
 [输顿定律](https://www.bridgewebs.com/porthcawl/LOSING%20TRICK%20COUNT.htm) <br/>
 [The NebulousTwo Club](https://www.bridgewebs.com/ocala/The%20Nebulous%20Two%20Club.pdf)<br/>
 [Serious 3NT](http://www.acblunit390.org/Simon/bob-ser3n.htm)<br/>
-[Response Over Opp's takeout double](https://github.com/folksbridge21/system2/wiki/Response-Over-Opp%27s-takeout-double)<br/>
+[One minor open Response Over Opp's takeout double](https://github.com/folksbridge21/system2/wiki/Response-Over-Opp%27s-takeout-double)<br/>
 [Overcall over partner’s 1NT](https://github.com/folksbridge21/system2/wiki/Overcall-over-partner%E2%80%99s-1NT)<br/>
 [Defense against Precision 1C](https://github.com/michaelw123/system/wiki/Defense-against-Precision-1C)<br/>
 [Defense against 1C opening transfer response](https://github.com/michaelw123/system/wiki/Defense-against-1C-opening-transfer-response)<br/>
