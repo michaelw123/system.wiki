@@ -1,4 +1,4 @@
-
+[Nebulous two way club convention](https://www.bridgewebs.com/ocala/The%20Nebulous%20Two%20Club.pdf) <br>
 
 1M - 2♣ = either balanced or clubs<br/>
 1M - 2♣ - 2♦ = either balanced or diamonds，点力不限<br/>
