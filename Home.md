@@ -35,4 +35,5 @@
 [Defense against 1C opening transfer response](https://github.com/michaelw123/system/wiki/Defense-against-1C-opening-transfer-response)<br/>
 [Defense Against Multi 2D Opening](https://github.com/folksbridge21/system2/wiki/Z_Defense-Against-Multi-2D-Opening)<br/>
 [Defensive Bidding](https://github.com/michaelw123/system/wiki/Defensive-Bidding)<br/>
+[2NT open](https://github.com/folksbridge21/system2/wiki/B4%EF%BC%9A2NT%E5%BC%80%E5%8F%AB)<br/>
 
