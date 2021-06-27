@@ -25,7 +25,7 @@
 [Woolsey](https://github.com/folksbridge21/system2/wiki/Woolsey)<br/>
 [smith echo](https://github.com/folksbridge21/system2/wiki/Smith-Echo)<br/>
 [输顿定律](https://www.bridgewebs.com/porthcawl/LOSING%20TRICK%20COUNT.htm) <br/>
-[The NebulousTwo Club](https://www.bridgewebs.com/ocala/The%20Nebulous%20Two%20Club.pdf)<br/>
+[The NebulousTwo Club](https://github.com/michaelw123/system/wiki/Nebulous-2C)<br/>
 [Serious 3NT](http://www.acblunit390.org/Simon/bob-ser3n.htm)<br/>
 [2NT-after-1m-1M-2M](https://github.com/michaelw123/system/wiki/2NT-after-1m-1M-2M)<br/>
 [One Major Open](https://github.com/michaelw123/system/wiki/one-major-open)<br/>
