@@ -37,4 +37,4 @@
 [Response-Over-Opp's-takeout-double](https://github.com/folksbridge21/system2/wiki/Response-Over-Opp's-takeout-double)<br/>
 [2NT open](https://github.com/folksbridge21/system2/wiki/B4%EF%BC%9A2NT%E5%BC%80%E5%8F%AB)<br/>
 [Fit Showing](https://github.com/michaelw123/system/wiki/Fit-Showing)<br/>
-[Kickback[(https://github.com/folksbridge21/system2/wiki/Kickback-RKC)
+[Kickback](https://github.com/folksbridge21/system2/wiki/Kickback-RKC)
